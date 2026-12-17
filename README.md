@@ -46,6 +46,7 @@ I'm a software developer with a background in architecture and interior design. 
 ## Featured Projects
 
 ### [Interior Moodboard](https://github.com/OlgaCNi/Interior_Moodboard)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_App-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://interior-moodboard.vercel.app)
 
 A full-stack interior design application for creating interactive moodboards, managing products, and tracking project budgets.
 
