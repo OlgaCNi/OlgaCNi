@@ -70,4 +70,4 @@ A full-stack interior design application for creating interactive moodboards, ma
 
 ## Let's Connect
 
-[![Email](https://img.shields.io/badge/Email-Contact_me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:olganikolaev.c@gmail.com)
+- **Email:** olganikolaev.c@gmail.com
