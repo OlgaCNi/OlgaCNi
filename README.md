@@ -7,7 +7,6 @@ I'm a software developer with a background in architecture and interior design. 
 
 - Based in Israel
 - Graduate of the she codes; Full Stack Development Program
-- Currently expanding my TypeScript skills
 - Open to Junior Frontend and Full Stack opportunities
 
 ## Tech Stack
