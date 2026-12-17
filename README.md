@@ -48,6 +48,17 @@ I'm a software developer with a background in architecture and interior design. 
 ### [Interior Moodboard](https://github.com/OlgaCNi/Interior_Moodboard)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_App-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://interior-moodboard.vercel.app)
 
+### Demo Account
+
+Use the following credentials to explore the application
+without creating a new account:
+
+- **Email:** example@gmail.com
+- **Password:** n*)Ox/+:]q2?
+
+The demo account includes a pre-configured moodboard
+to showcase the application's core features.
+
 A full-stack interior design application for creating interactive moodboards, managing products, and tracking project budgets.
 
 - Interactive drag-and-drop canvas
